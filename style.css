@@ -1,0 +1,167 @@
+
+body {
+    font-family: sans-serif;
+    background-color: black;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+.button {
+    background-color: #ce3636;
+    color: black;
+    text-decoration: none;
+    padding: 15px;
+    font-size: 24px;
+    border-radius: 10px;
+    display: block;
+    
+}
+
+nav {
+    border-top: 5px solid white;
+    border-bottom: 5px solid white;
+    padding: 25px 100px 25px 95px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.nav-link {
+    font-size: 24px;
+    color: white;
+    text-decoration: none;
+    display: block;
+}
+
+h1 {
+    text-align: center;
+    color: white;
+    font-size: 36px;
+    margin-top: 45px;
+    margin-bottom: 40px;
+}
+
+.post-text {
+    font-size: 24px;
+}
+
+.info {
+    display: flex;
+    flex-wrap: wrap;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.post {
+    text-align: center;
+    background-color: white;
+    padding: 15px 45px 30px 45px;
+    width: 400px;
+    margin: 20px;
+    position: relative;
+}
+
+
+
+.full-image {
+    margin: 100px 0px 0px 0px;
+}
+
+.social {
+    display: block;
+    width: 30px;
+}
+
+footer {
+    background: #c41818;
+    background: linear-gradient(180deg, rgb(33,33,33) 0%, rgb(255, 255, 255) 50%, rgb(18, 18, 18) 100%);
+    background-color: white;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 30px 30px 20px 45px;
+}
+
+.footer-text {
+     font-size: 24px;
+    margin-right: 30px;
+    text-shadow: 3px 1px 6.5px red;
+}
+
+.footer-text span {
+    color: #fe0000bf;
+    font-weight: bolder;
+}
+aside{
+    position:fixed;
+    top: 250px;
+    color: white;
+    background-color: #c30505;
+    border-radius:15px;
+    padding:10px;
+    width: 85px;
+    left:0%;
+    text-align: center;
+}
+.logo{
+    width:150px; 
+}
+.social{
+    display: inline-block;
+}
+
+body{
+   background: #000000;
+background: linear-gradient(180deg,rgba(0, 0, 0, 1) 0%, rgba(150, 149, 149, 1) 36%, rgba(0, 0, 0, 1) 100%);
+}
+ul{
+    font-size: 24px;
+}
+
+.about{
+  display: flex;
+}
+
+h2 {
+    text-align: center;
+    padding-left:45px;
+    padding-top: 50px;
+    font-size: 40px;
+}
+.map {
+    position: relative;
+    text-align: center;
+    margin-bottom:40px;
+}
+
+.marker {
+    position: absolute;
+    left: 800px;
+    top: 200px;
+}
+
+.marker span {
+    background-color: white;
+    font-size: 25px;
+    padding: 10px;
+}
+.marker:hover span{
+    box-shadow: inset 3px 3px 3px 3px red;
+    border-radius: 5px;
+}
+.nav-link:hover{
+    text-shadow: 0 0 20px white;
+  
+}
+.button:hover {
+   box-shadow: 3px 5px 20px 0 red;
+   transition: 0.4s ease-in
+}
+
+
+
